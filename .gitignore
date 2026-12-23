@@ -26,3 +26,11 @@ build/
 *.tgz
 *.lock
 *.coverage
+
+# Secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
